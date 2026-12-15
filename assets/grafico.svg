@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="360" viewBox="0 0 720 360">
+<rect width="720" height="360" fill="#f5edd8"/>
+<text x="36" y="42" font-family="monospace" font-size="20" fill="#33261a">ARA 615 · Relatórios Programados — boletim</text>
+<text x="36" y="66" font-family="monospace" font-size="13" fill="#7a6547">referência 2026-12-15 06:00 · simulação local, nenhum envio real</text>
+<text x="36" y="94" font-family="monospace" font-size="14" fill="#33261a">vendas por dia · soma 9920 · variação +45.8%</text>
+<rect x="48" y="175" width="76" height="117" fill="#8a3324"/>
+<text x="86" y="167" font-family="monospace" font-size="13" fill="#33261a" text-anchor="middle">1200</text>
+<text x="86" y="312" font-family="monospace" font-size="12" fill="#7a6547" text-anchor="middle">12-08</text>
+<rect x="138" y="161" width="76" height="131" fill="#8a3324"/>
+<text x="176" y="153" font-family="monospace" font-size="13" fill="#33261a" text-anchor="middle">1350</text>
+<text x="176" y="312" font-family="monospace" font-size="12" fill="#7a6547" text-anchor="middle">12-09</text>
+<rect x="228" y="185" width="76" height="107" fill="#8a3324"/>
+<text x="266" y="177" font-family="monospace" font-size="13" fill="#33261a" text-anchor="middle">1100</text>
+<text x="266" y="312" font-family="monospace" font-size="12" fill="#7a6547" text-anchor="middle">12-10</text>
+<rect x="318" y="146" width="76" height="146" fill="#8a3324"/>
+<text x="356" y="138" font-family="monospace" font-size="13" fill="#33261a" text-anchor="middle">1500</text>
+<text x="356" y="312" font-family="monospace" font-size="12" fill="#7a6547" text-anchor="middle">12-11</text>
+<rect x="408" y="154" width="76" height="138" fill="#8a3324"/>
+<text x="446" y="146" font-family="monospace" font-size="13" fill="#33261a" text-anchor="middle">1420</text>
+<text x="446" y="312" font-family="monospace" font-size="12" fill="#7a6547" text-anchor="middle">12-12</text>
+<rect x="498" y="137" width="76" height="155" fill="#8a3324"/>
+<text x="536" y="129" font-family="monospace" font-size="13" fill="#33261a" text-anchor="middle">1600</text>
+<text x="536" y="312" font-family="monospace" font-size="12" fill="#7a6547" text-anchor="middle">12-13</text>
+<rect x="588" y="122" width="76" height="170" fill="#8a3324"/>
+<text x="626" y="114" font-family="monospace" font-size="13" fill="#33261a" text-anchor="middle">1750</text>
+<text x="626" y="312" font-family="monospace" font-size="12" fill="#7a6547" text-anchor="middle">12-14</text>
+<text x="36" y="344" font-family="monospace" font-size="12" fill="#7a6547">destinos mascarados · envio só com URL indicada pelo usuário</text>
+</svg>

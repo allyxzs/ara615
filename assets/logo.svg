@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="192" height="192" viewBox="0 0 192 192">
+  <rect width="192" height="192" rx="28" fill="#3d3428"/>
+  <rect x="34" y="22" width="124" height="148" fill="#f5edd8" stroke="#96825f" stroke-width="3"/>
+  <g fill="#3d3428">
+    <circle cx="46" cy="42" r="4"/><circle cx="46" cy="74" r="4"/><circle cx="46" cy="106" r="4"/><circle cx="46" cy="138" r="4"/>
+    <circle cx="146" cy="42" r="4"/><circle cx="146" cy="74" r="4"/><circle cx="146" cy="106" r="4"/><circle cx="146" cy="138" r="4"/>
+  </g>
+  <text x="96" y="52" font-family="monospace" font-size="15" font-weight="bold" fill="#33261a" text-anchor="middle">BOLETIM</text>
+  <line x1="58" y1="62" x2="134" y2="62" stroke="#8a3324" stroke-width="3"/>
+  <g stroke="#7a6547" stroke-width="4">
+    <line x1="60" y1="80" x2="132" y2="80"/><line x1="60" y1="96" x2="118" y2="96"/>
+    <line x1="60" y1="112" x2="126" y2="112"/>
+  </g>
+  <g transform="rotate(-13 118 138)">
+    <circle cx="118" cy="138" r="30" fill="none" stroke="#8a3324" stroke-width="4"/>
+    <text x="118" y="144" font-family="monospace" font-size="15" font-weight="bold" fill="#8a3324" text-anchor="middle">07:30</text>
+  </g>
+</svg>
