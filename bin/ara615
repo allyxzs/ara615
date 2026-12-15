@@ -1,0 +1,12 @@
+#!/bin/sh
+# Lançador do ARA 615 — Relatórios Programados.
+# Usa o binário de release se existir; senão compila com o cargo do sistema.
+# Nenhuma crate externa é baixada.
+set -eu
+RAIZ=$(CDPATH= cd -- "$(dirname -- "$0")/.." && pwd)
+BIN="$RAIZ/target/release/ara615"
+if [ -x "$BIN" ]; then
+  exec "$BIN" "$@"
+fi
+cd "$RAIZ"
+exec cargo run --release --quiet -- "$@"
